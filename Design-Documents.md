@@ -21,5 +21,24 @@
             * Github or resume
          * Email signup form (Bonus)
    * Campaign Show
-
-      
+      * NavBar
+      * Campaign Hero Container
+         * Image Pane
+            * Thumbnail Images (Bonus)
+         * Campaign Funding
+            * Campaign Founder Information
+            * Campaign Funding Progress
+            * Campaign Funding/Social Buttons
+         * Campaign Details
+            * Campaign Detail Nav
+            * Campaign Body
+               * Inner Components
+                  * Story, FAQ, Updates, Comments (~Bonus)
+            * Campaign Perk List
+               * Perk List Item 
+         * Back Campaign Modal
+            * Campaign Contribution Box
+            * Campaign Perk Selection
+   * Checkout Page
+   * Campaign Create Form
+ 
