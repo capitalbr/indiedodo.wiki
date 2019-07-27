@@ -1,6 +1,9 @@
-* Splash
-   * Components
+*Pages
+   * All
       * Nav Bar
+      * Modal Sign In
+      * Modal Sign Up
+   * Splash
       * Featured Campaign Image
          * Navigation Box
          * Sign up box
@@ -40,5 +43,12 @@
             * Campaign Contribution Box
             * Campaign Perk Selection
    * Checkout Page
+      * Checkout Title
+      * User Information
+         * Current User Information
+         * Payment Information
+      * Contribution Summary
+ 
    * Campaign Create Form
+   * User Profile Page
  
