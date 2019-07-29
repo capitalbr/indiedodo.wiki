@@ -6,7 +6,7 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique | 
-| `bio_header`| string    | not null                  |  
+| `bio_header`     | string    | not null                  |  
 | `bio`| string    | not null                  |        
 | `password_digest` | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
@@ -25,7 +25,7 @@
 | `overview`     | string    | not null |
 | `story`     | string    | not null |
 | `faq`     | string    | not null |
-| `image_url`     | string    | not null |
+| `image_url`     | id    | not null |
 | `category`     | string    | not null |
 | `goal`             | float    | not null |
 | `end_date`             | datetime    | not null |
@@ -54,50 +54,55 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `body`       | string    | not null |
-| `campaign_id`        | integer    | not null, indexed, foreign_key | 
+| `campaign`        | id    | not null, indexed | 
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ campaign_id belongs_to campaigns
++ campaign is a campaign ObjectID
 
 
 ## `comments`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `campaign_id`        | integer    | not null, indexed, foreign_key |
-| `user_id`        | integer    | not null, indexed, foreign_key |
+| `campaign_id`        | id    | not null, indexed |
+| `user_id`        | id    | not null, indexed |
 | `body`     | string    | not null |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ user_id belongs_to users
-+ campaign_id belongs_to campaigns
++ user is a user ObjectID
++ campaign is a campaign ObjectID
 
 ## `contributions`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `campaign_id`        | integer    | not null, indexed, foreign_key |
-| `user_id`        | integer    | not null, indexed, foreign_key |
+| `campaign`        | id    | not null, indexed |
+| `user`        | id    | not null, indexed |
+| `perks`        | id    | not null, indexed |
 | `amount`     | float    | not null |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ user_id belongs_to users
-+ campaign_id belongs_to campaigns
++ user is a user ObjectID
++ campaign is a campaign ObjectID
++ perk is a collection of perk ObjectID's
 
 ## `perks`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `campaign_id`        | integer    | not null, indexed, foreign_key |
-| `cost`        | integer    | not null, indexed, foreign_key |
+| `campaign`        | id    | not null, indexed |
+| `cost`        | integer    | not null, indexed  |
+| `title`     | string    | not null |
 | `description`     | string    | not null |
+| `inventory_info`     | string    | not null |
+| `shipping_info`     | string    | not null |
+| `est_shipping`     | string    | not null |
 | `image_url`     | string    | not null |
 | `option`     | string    | not null |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-
-+ campaign_id belongs_to campaigns
++ campaign is a campaign ObjectID
