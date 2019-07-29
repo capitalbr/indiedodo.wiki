@@ -79,8 +79,8 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `campaign`        | id    |              |
-| `user`        | id    | not null, indexed |
-| `perks`        | id    | not null, indexed |
+| `user`        | id    |  |
+| `perks`        | id    |  |
 | `amount`     | float    | not null |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
