@@ -27,7 +27,6 @@
 | `faq`     | string    | not null |
 | `image_url`     | string    | not null |
 | `category`     | string    | not null |
-| `raised`             | float    | not null |
 | `goal`             | float    | not null |
 | `end_date`             | datetime    | not null |
 | `created_at`      | datetime  | not null                  |
