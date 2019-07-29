@@ -54,7 +54,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `body`       | string    | not null |
-| `campaign`        | id    | not null, indexed | 
+| `campaign`        | id    |                     | 
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -65,8 +65,8 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `campaign_id`        | id    | not null, indexed |
-| `user_id`        | id    | not null, indexed |
+| `campaign`        | id    |                    |
+| `user`        | id    |                |
 | `body`     | string    | not null |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
@@ -78,7 +78,7 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `campaign`        | id    | not null, indexed |
+| `campaign`        | id    |              |
 | `user`        | id    | not null, indexed |
 | `perks`        | id    | not null, indexed |
 | `amount`     | float    | not null |
@@ -93,7 +93,7 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `campaign`        | id    | not null, indexed |
+| `campaign`        | id    |     |
 | `cost`        | integer    | not null, indexed  |
 | `title`     | string    | not null |
 | `description`     | string    | not null |
