@@ -74,6 +74,19 @@
 + user_id belongs_to users
 + campaign_id belongs_to campaigns
 
+## `contributions`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `campaign_id`        | integer    | not null, indexed, foreign_key |
+| `user_id`        | integer    | not null, indexed, foreign_key |
+| `amount`     | float    | not null |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ user_id belongs_to users
++ campaign_id belongs_to campaigns
+
 ## `perks`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
