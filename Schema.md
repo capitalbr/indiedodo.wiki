@@ -54,11 +54,11 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `body`       | string    | not null |
-| `user_id`        | integer    | not null, indexed, foreign_key | 
+| `campaign_id`        | integer    | not null, indexed, foreign_key | 
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ user_id belongs_to users
++ campaign_id belongs_to campaigns
 
 
 ## `comments`
@@ -67,6 +67,7 @@
 | `id`              | integer   | not null, primary key     |
 | `campaign_id`        | integer    | not null, indexed, foreign_key |
 | `user_id`        | integer    | not null, indexed, foreign_key |
+| `body`     | string    | not null |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
