@@ -55,6 +55,7 @@
 | `id`              | integer   | not null, primary key     |
 | `body`       | string    | not null |
 | `campaign`        | id    |                     | 
+| `user`        | id    |                     |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
