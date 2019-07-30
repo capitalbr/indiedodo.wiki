@@ -25,15 +25,17 @@
 | `overview`     | string    | not null |
 | `story`     | string    | not null |
 | `faq`     | string    | not null |
-| `image_url`     | id    | not null |
+| `image_url`     | string    | not null |
 | `category`     | string    | not null |
 | `goal`             | float    | not null |
 | `end_date`             | datetime    | not null |
+| `user`     | id    | not null |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 + index on `title, unique: true`
 + index on `category`
++ user is a user ObjectID
 
 ## `species`
 | column name       | data type | details                   |
@@ -55,7 +57,6 @@
 | `id`              | integer   | not null, primary key     |
 | `body`       | string    | not null |
 | `campaign`        | id    |                     | 
-| `user`        | id    |                     |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
